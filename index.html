@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>個人簡歷｜Single Page Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="主導覽列">
+      <a href="#profile" class="brand">MyPortfolio</a>
+      <ul class="nav-links">
+        <li><a href="#profile">關於我</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#timeline">經歷</a></li>
+        <li><a href="#projects">作品集</a></li>
+        <li><a href="#contact">聯絡方式</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. 個人資訊區塊 -->
+    <section id="profile" class="section hero">
+      <img
+        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+        alt="個人示意頭像"
+        class="avatar"
+      />
+      <div class="hero-content">
+        <p class="eyebrow">Single Page Portfolio</p>
+        <h1>李曉妮</h1>
+        <p class="bio">
+          喜歡探索各方面的領域，了解更多的事物。
+        </p>
+        <div class="contact-inline">
+          <a href="mailto:415570585@cloud.fju.edu.tw">415570585@cloud.fju.edu.tw</a>
+          <span>·</span>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 技能展示區 -->
+    <section id="skills" class="section">
+      <h2>技能展示（Skills）</h2>
+      <div class="skill-bars">
+        <div class="skill-item">
+          <div class="skill-meta">
+            <span>HTML / CSS / 數理計算</span>
+            <span>85%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-meta">
+            <span>Git / GitHub 批判思考</span>
+            <span>80%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-meta">
+            <span>活動設計與美術創作</span>
+            <span>88%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 88%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 學習經歷時間軸 -->
+    <section id="timeline" class="section">
+      <h2>學習經歷時間軸</h2>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <span class="period">大一（2026）</span>
+          <h3>課程專題與前端實作練習</h3>
+          <p>獨立完成單頁個人簡歷網站與 Git 分支、PR、版本回復及 GitHub Pages 部署流程。</p>
+        </li>
+        <li class="timeline-item">
+          <span class="period">高中時期</span>
+          <h3>科學創意競賽</h3>
+          <p>和隊員合力完成挑戰項目。</p>
+        </li>
+        <li class="timeline-item">
+          <span class="period">國中時期</span>
+          <h3>班級幹部</h3>
+          <p>負責統整教室日誌及按時完成教務處所需的班級作業流程。</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4. 專案作品集展示 -->
+    <section id="projects" class="section">
+      <h2>專案作品集</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>個人響應式簡歷網站</h3>
+          <p class="role">角色分工：全端版面規劃與 Git 流程實作</p>
+          <p>結合語意化 HTML、RWD 網格與平滑捲動互動，並透過 GitHub Pages 對外發布。</p>
+        </article>
+
+        <article class="project-card">
+          <h3>化學小論文</h3>
+          <p class="role">角色分工：蒐集資料、撰寫內容</p>
+          <p>從一次次失敗的實驗中獲取經驗，以完成理想的目標。</p>
+        </article>
+
+        <article class="project-card">
+          <h3>心理學研究-犯罪心理學</h3>
+          <p class="role">角色分工：自主學習</p>
+          <p>在網路上蒐集資料並學習。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 聯絡方式區塊 -->
+    <section id="contact" class="section contact-box">
+      <h2>聯絡方式</h2>
+      <p>歡迎透過 Email 與我聯繫交流專案、合作或實習機會。</p>
+      <a href="mailto:415570585@cloud.fju.edu.tw" class="btn-primary">寄信聯絡：415570585@cloud.fju.edu.tw</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 個人簡歷網站 · Built with HTML & CSS</p>
+  </footer>
+</body>
+</html>
